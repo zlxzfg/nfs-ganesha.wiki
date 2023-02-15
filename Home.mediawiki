@@ -1,4 +1,3 @@
-Welcome to the nfs-ganesha wiki!
 The GPFS, VFS, XFS, and LUSTRE FSALs all use POSIX file systems that are mounted on the NFS Ganesha host. When processing exports for these FSALs, NFS Ganesha will read the mount table using the getmntent system call to discover file systems and then prepare them for NFS export.
 
 == FSID ==
